@@ -1,16 +1,37 @@
-## Hi there 👋
+## Hi, I'm Jacob!
 
-<!--
-**JacobChoi5/JacobChoi5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at Stevens Institute of Technology with a strong interest in cybersecurity.
+I've built projects across penetration testing, systems programming, and networking, and I enjoy working close to the operating system and network stack.
 
-Here are some ideas to get you started:
+### Featured Projects
+- [Penetration Testing Lab](https://github.com/JacobChoi5/metasploit-vulnerabilities)
+- [Local UDP Chat App](https://github.com/JacobChoi5/local-udp-chat-app)
+- [Minishell](https://github.com/JacobChoi5/minishell)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Interests
+- Cybersecurity & Network Security
+- Linux & Systems Programming
+- Penetration Testing
+- Secure Coding
+
+### Skills & Technologies
+- Languages: C, Python, Bash, Java, JavaScript, C++
+- Security & Network Tools: Kali Linux, Metasploit, Nmap, Wireshark, tcpdump, Telnet, Netcat
+- Operating Systems: Linux, Windows, Unix
+- Networking: TCP/IP, UDP, Sockets, Port Forwarding
+- Concepts: Vulnerability Assessment, Enumeration, Exploitation
+- Developer & Debugging Tools: GDB, Valgrind, Make
+
+### In Progress
+- BillSplit: Senior Design Project
+- LetterboxdWrapped: Web Application Project
+- Local Job Finder: SEC Project
+
+### Currently Learning
+- Penetration testing tools and workflows
+- Vulnerability assessment techniques
+- Network protocol behavior
+
+### Contact
+Email: jacob.daniel.choi@gmail.com
+LinkedIn: [LinkedIn](linkedin.com/in/jacob-d-choi)
